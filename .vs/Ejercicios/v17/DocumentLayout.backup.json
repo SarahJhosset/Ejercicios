@@ -1,0 +1,312 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\stackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\stackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\sumarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\sumarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\models\\stackrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\models\\stackrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\contarpalabrascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\contarpalabrascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\models\\textorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\models\\textorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\traducircontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\traducircontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\models\\numerosrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\models\\numerosrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\filtrarparescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\filtrarparescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\buscarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\buscarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\frutascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\frutascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\parimparcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\parimparcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\saludocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\saludocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\ejercicios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\ejercicios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\ejercicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\ejercicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|c:\\users\\sarah\\desktop\\tecweb\\ejercicios\\ejercicios\\controllers\\basicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30A6124-2F66-4469-A788-AD2EEA419CF5}|Ejercicios\\Ejercicios.csproj|solutionrelative:ejercicios\\controllers\\basicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StackRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Models\\StackRequest.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Models\\StackRequest.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Models\\StackRequest.cs",
+              "RelativeToolTip": "Ejercicios\\Models\\StackRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:31:38.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SumarController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\SumarController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\SumarController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\SumarController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\SumarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:35:33.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StackController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\StackController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\StackController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\StackController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\StackController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:29:39.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContarPalabrasController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\ContarPalabrasController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\ContarPalabrasController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\ContarPalabrasController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\ContarPalabrasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:52:39.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TextoRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Models\\TextoRequest.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Models\\TextoRequest.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Models\\TextoRequest.cs",
+              "RelativeToolTip": "Ejercicios\\Models\\TextoRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:51:56.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TraducirController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\TraducirController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\TraducirController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\TraducirController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\TraducirController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:50:38.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NumerosRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Models\\NumerosRequest.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Models\\NumerosRequest.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Models\\NumerosRequest.cs",
+              "RelativeToolTip": "Ejercicios\\Models\\NumerosRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:41:13.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FiltrarParesController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\FiltrarParesController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\FiltrarParesController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\FiltrarParesController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\FiltrarParesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:40:07.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BuscarController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\BuscarController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\BuscarController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\BuscarController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\BuscarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:38:33.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrutasController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\FrutasController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\FrutasController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\FrutasController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\FrutasController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:37:32.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ParImparController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\ParImparController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\ParImparController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\ParImparController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\ParImparController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:36:31.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SaludoController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\SaludoController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\SaludoController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\SaludoController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\SaludoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:33:48.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Ejercicios",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Ejercicios.csproj",
+              "RelativeDocumentMoniker": "Ejercicios\\Ejercicios.csproj",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Ejercicios.csproj",
+              "RelativeToolTip": "Ejercicios\\Ejercicios.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T18:30:37.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EjerciciosController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\EjerciciosController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\EjerciciosController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\EjerciciosController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\EjerciciosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:23:43.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Ejercicios\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Ejercicios\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-05T13:00:15.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Program.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Program.cs",
+              "RelativeToolTip": "Ejercicios\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:45:50.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BasicoController.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\BasicoController.cs",
+              "RelativeDocumentMoniker": "Ejercicios\\Controllers\\BasicoController.cs",
+              "ToolTip": "C:\\Users\\sarah\\Desktop\\TecWeb\\Ejercicios\\Ejercicios\\Controllers\\BasicoController.cs",
+              "RelativeToolTip": "Ejercicios\\Controllers\\BasicoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:32:35.628Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
